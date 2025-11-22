@@ -1,0 +1,86 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+body,
+html,
+#app {
+  height: 100%;
+  margin: 0;
+}
+#app {
+  display: flex;
+  height: 100vh;
+}
+#sidebar {
+  width: 260px;
+  padding: 16px;
+  background: #f6f6f8;
+  border-right: 1px solid #ddd;
+  overflow: auto;
+}
+#sidebar h2 {
+  margin-top: 0;
+}
+#user-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+#user-list li {
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#user-list li:hover {
+  background: #fff;
+}
+.badge {
+  display: inline-block;
+  min-width: 24px;
+  padding: 2px 6px;
+  border-radius: 12px;
+  font-size: 12px;
+  text-align: center;
+  color: white;
+  margin-left: 6px;
+}
+.badge.green {
+  background: #27ae60;
+}
+.badge.red {
+  background: #c0392b;
+}
+#main {
+  flex: 1;
+  padding: 16px;
+  overflow: auto;
+}
+#user-detail {
+  margin-bottom: 16px;
+}
+.photo-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.photo {
+  width: 200px;
+  border: 1px solid #ddd;
+  padding: 8px;
+  background: #fff;
+}
+.photo img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  background: #eee;
+}
+.comment {
+  font-size: 13px;
+  padding: 6px 0;
+  border-top: 1px dashed #eee;
+}

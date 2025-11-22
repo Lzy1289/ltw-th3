@@ -1,0 +1,61 @@
+:root {
+  --sidebar-width: 260px;
+}
+* {
+  box-sizing: border-box;
+  font-family: Inter, Arial, sans-serif;
+}
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+#app-root {
+  display: flex;
+  height: 100vh;
+}
+#sidebar {
+  width: var(--sidebar-width);
+  padding: 16px;
+  background: #f6f6f8;
+  border-right: 1px solid #ddd;
+  overflow: auto;
+}
+#main {
+  flex: 1;
+  padding: 16px;
+  overflow: auto;
+}
+.user-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.user-list li {
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+.photo-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.photo {
+  width: 220px;
+  border: 1px solid #ddd;
+  padding: 8px;
+  background: #fff;
+}
+.photo img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  background: #eee;
+}
+.comment {
+  font-size: 13px;
+  padding: 6px 0;
+  border-top: 1px dashed #eee;
+}
